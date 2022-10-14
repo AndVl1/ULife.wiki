@@ -13,6 +13,15 @@ Back-end code can be found [here](https://github.com/siiena25/unity-life/tree/ma
 - Loading images to [ImgBB](https://ru.imgbb.com)
 - Uploading apk's to Telegram chats
 
+# Making own fork
+
+- Fork project
+- Add to local.properties
+  - `IMGBB_API_KEY = `API key from [imgBB](https://api.imgbb.com)
+  - `POSITIONSTACK_API_KEY = ` API key from [positionstack](https://positionstack.com)
+  - `maps_api_key = ` Google Maps API key from [Google Cloud console](https://console.cloud.google.com) (you should create and link application)
+- Build :)
+
 
 
 
